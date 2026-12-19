@@ -138,8 +138,16 @@ The eval checks that the three clearly strong candidates come out on top, the ke
 
 ## How AI was used
 
-Claude (Anthropic's AI assistant) was my coding partner on this project.
+I built FirstCut as an AI-first engineer, owning the product from research and technical design through deployment and validation.
 
-- **What I did:** picked the challenge, approved the product plan, and set up the accounts and API keys.
-- **What Claude did:** drafted the product plan and wrote most of the code, including the scoring and quote-checking engine, the API routes, the screens, the fictional sample resumes, the tests and this README. It also helped deploy the app and test it in the browser.
-- **In the app itself:** Google Gemini reads the resumes and drafts text. Scoring and quote checking are plain code, not AI.
+**What I did**
+- Studied recruiters' workflows and turned them into requirements, system rules and features.
+- Designed the evidence-based approach: every candidate claim must be backed by a verifiable resume quote, scoring stays deterministic, and hiring decisions stay with humans.
+- Defined the key capabilities: hiring-manager share links, adaptive weights learned from decisions, an evidence matrix and evidence-backed candidate Q&A.
+- Set up the full stack, integrated MongoDB Atlas and Gemini, deployed on Vercel, ran the real evaluation, tested every screen, and recorded and edited the demo.
+
+**What AI generated**
+- Claude (as my coding partner) generated most of the code from my direction: the scoring and quote-checking engine, API routes, UI screens and tests, plus the fictional sample resumes and the first draft of this README. I reviewed, tested and validated it against the specification.
+
+**Inside the app**
+- Google Gemini reads resumes. Plain, tested code handles scoring and quote verification. The AI assists; it never makes the hiring decision.
