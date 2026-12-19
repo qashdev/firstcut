@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* FirstCut design tokens: light, calm, one accent (deep green), amber for warnings. */
+@theme {
+  --color-paper: #fafaf8;
+  --color-surface: #ffffff;
+  --color-ink: #16181d;
+  --color-muted: #5b616e;
+  --color-line: #e3e4e0;
+
+  --color-accent: #1f5f3f;
+  --color-accent-strong: #174a31;
+  --color-accent-soft: #e7f1eb;
+
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fdf3dc;
+  --color-danger: #a12a1f;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-accent text-white hover:bg-accent-strong;
+  }
+  .btn-secondary {
+    @apply border border-line bg-surface text-ink hover:bg-paper;
+  }
+  .btn-quiet {
+    @apply text-muted hover:bg-paper hover:text-ink;
+  }
+  .btn-danger {
+    @apply border border-danger/30 bg-surface text-danger hover:bg-danger/5;
+  }
+  .input {
+    @apply w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted/70 focus:border-accent;
+  }
+  .label {
+    @apply text-xs font-semibold tracking-wide text-muted uppercase;
+  }
+  .tag {
+    @apply inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium;
+  }
+}
+
+/* The signature visual: a verified quote highlighted inside the resume. */
+mark.quote {
+  background: transparent;
+  color: inherit;
+  border-bottom: 2px solid color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+mark.quote-active {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+  border-radius: 2px;
+  scroll-margin: 120px;
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}

@@ -1,0 +1,18 @@
+GRACE LIU
+Frontend Developer
+grace.liu@example.com | github.com/grace-liu-demo | Seattle, WA
+
+EXPERIENCE
+Frontend Engineer, Cloudberry Apps (fictional) — 2021 to present
+- Build React and TypeScript dashboards for a project management product.
+- Improved page load time by 40% by code-splitting the main bundle.
+- Wrote the component library used by 4 product teams.
+
+Junior Web Developer, Pixelworks Studio (fictional) — 2019 to 2021
+- Built marketing websites for local businesses, including a mortgage broker's landing page.
+
+SKILLS
+React, TypeScript, Next.js, CSS, accessibility, Jest
+
+EDUCATION
+B.S. Computer Science, Evergreen Coast University (fictional)
