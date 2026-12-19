@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:57:46.716Z",
+  "generatedAt": "2026-12-19T14:20:53.706Z",
   "model": "gemini-3.5-flash-lite",
   "warnings": [
     {
@@ -14,55 +14,48 @@
   "jobPost": {
     "title": "Mortgage Loan Officer",
     "fullPost": "About the role\nHarbor & Pine Home Loans is hiring a Mortgage Loan Officer to guide home buyers and homeowners from first conversation to closing. This is a commission-based role with a base salary. [Add salary range] [Add location] [Add work hours] [Add benefits]\n\nWhat you'll do\n- Originate residential purchase and refinance loans for borrowers across multiple states\n- Advise borrowers on conventional, FHA, VA, USDA and jumbo loan options\n- Build and maintain a referral pipeline with real estate agents, builders and financial planners\n- Collect and review borrower documents and keep every file compliant with TRID, RESPA and fair lending rules\n- Work closely with processors and underwriters to close loans on time\n- Keep your pipeline up to date in our LOS (Encompass) and CRM\n\nWhat you'll bring\n- Active NMLS mortgage loan originator license, or the ability to obtain one within 60 days\n- 2+ years of residential mortgage origination experience\n- Strong knowledge of agency and government loan programs\n- Excellent phone and video communication skills; comfortable selling remotely\n\nNice to have\n- Experience with self-employed borrowers and non-QM products\n- Bilingual (English and Spanish)\n- Existing book of realtor relationships\n\nHow to apply\n[Add how to apply]",
-    "shortPost": "Harbor & Pine Home Loans is hiring a Mortgage Loan Officer! Originate purchase and refinance loans, advise on loan options, and build referral pipelines. Requires active NMLS license or ability to obtain in 60 days, and 2+ years mortgage origination experience. Commission-based with base salary. [Add salary range] [Add location] [Add how to apply]",
+    "shortPost": "Harbor & Pine Home Loans is hiring a Mortgage Loan Officer (Remote, US). Originate loans, advise borrowers, and build referral pipelines. Requires active NMLS license and 2+ years experience. Commission-based with base salary. [Add salary range] [Add how to apply]",
     "missing": [
-      "Salary range",
-      "Specific location or states of operation",
+      "Salary range details",
+      "Specific remote location requirements",
       "Work hours",
       "Benefits package",
-      "How to apply details"
+      "How to apply"
     ],
     "platforms": [
       {
         "id": "linkedin",
         "name": "LinkedIn Jobs",
-        "reason": "Best for reaching professional white-collar financial services candidates.",
-        "audience": "Global professionals and passive job seekers.",
-        "tip": "Highlight remote work flexibility and commission structure upfront."
+        "reason": "Best for reaching licensed mortgage and financial professionals.",
+        "audience": "Mid to senior level professionals",
+        "tip": "Highlight the remote work option clearly in the headline."
       },
       {
         "id": "industry-associations",
         "name": "Industry associations and their job boards",
-        "reason": "Reaches licensed mortgage professionals actively seeking industry roles.",
-        "audience": "Specialized mortgage and finance practitioners.",
-        "tip": "Mention the NMLS license requirement clearly in the title or opening line."
+        "reason": "Reaches candidates with active NMLS licenses and mortgage experience.",
+        "audience": "Specialist mortgage and finance professionals",
+        "tip": "Include license requirements explicitly in the board posting."
       },
       {
-        "id": "ziprecruiter",
-        "name": "ZipRecruiter",
-        "reason": "Effective for US-based sales and service roles.",
-        "audience": "Active job seekers in the United States.",
-        "tip": "Use clear bullet points for experience and licensing requirements."
-      },
-      {
-        "id": "referrals",
-        "name": "Employee referrals",
-        "reason": "Leverages existing professional networks to find trusted loan officers.",
-        "audience": "Internal employees and professional contacts.",
-        "tip": "Encourage team members to share the posting with their industry contacts."
+        "id": "indeed",
+        "name": "Indeed",
+        "reason": "Effective for active job seekers looking for lending and sales roles.",
+        "audience": "Active job seekers across experience levels",
+        "tip": "Use clear bullet points for the required NMLS license and experience."
       }
     ],
     "skip": {
       "id": "internshala",
       "name": "Internshala",
-      "reason": "This role requires 2+ years of experience and an NMLS license, making it completely unsuitable for interns and freshers."
+      "reason": "The role requires at least 2 years of mortgage origination experience and an NMLS license, making it unsuitable for interns or freshers."
     },
-    "createdAt": "2026-12-19T13:57:16.722Z"
+    "createdAt": "2026-12-19T14:20:24.876Z"
   },
   "candidates": [
     {
       "fileName": "01-dana-whitfield.txt",
-      "name": "01-dana-whitfield.txt",
+      "name": "Dana Whitfield",
       "contact": {
         "emails": [
           "dana.whitfield@example.com"
@@ -77,7 +70,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Dana Whitfield",
         "headline": "Senior Mortgage Loan Officer",
         "totalYearsExperience": 7,
         "criteria": [
@@ -85,7 +78,7 @@
             "criterionId": "c1",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "The resume lists an active NMLS license number and mentions being licensed across four states.",
+            "reason": "The candidate has an active NMLS license number and multiple state licenses.",
             "quotes": [
               "Senior Mortgage Loan Officer | NMLS #1849203",
               "Licensed in NC, SC, VA and TN."
@@ -97,10 +90,10 @@
             "criterionId": "c2",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Seven years of residential origination experience are detailed with specific annual loan volumes and unit counts.",
+            "reason": "Seven years of residential origination experience with documented volume and units.",
             "quotes": [
-              "7 years of residential origination experience across purchase and refinance.",
-              "Originated $48.6M in residential loans in 2024 (162 units)"
+              "Originated $48.6M in residential loans in 2024 (162 units), 70% purchase business.",
+              "Licensed mortgage loan officer with 7 years of residential origination experience"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -109,10 +102,10 @@
             "criterionId": "c3",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Hands-on work with conventional, FHA, VA, and USDA loan programs is demonstrated through specific unit and volume metrics.",
+            "reason": "Detailed hands-on execution of conventional, FHA, VA, and USDA loans with specific metrics.",
             "quotes": [
-              "Closed FHA, VA and USDA loans for first-time buyers",
-              "Originated conventional and FHA loans"
+              "Closed FHA, VA and USDA loans for first-time buyers; VA loans were 28% of my 2024 volume.",
+              "Originated conventional and FHA loans, growing from 3 to 11 closings per month."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -121,9 +114,9 @@
             "criterionId": "c4",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Active referral pipeline building is documented through a network of real estate agents and co-hosted seminars.",
+            "reason": "Demonstrated success in building an active realtor network producing measurable business.",
             "quotes": [
-              "Built a referral network of 35 active real estate agents through monthly co-hosted homebuyer seminars"
+              "Built a referral network of 35 active real estate agents through monthly co-hosted homebuyer seminars; agent referrals produced 61% of closed units."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -132,10 +125,10 @@
             "criterionId": "c5",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "File compliance is supported by low post-closing defect rates on internal audits and zero compliance findings in state exams.",
+            "reason": "Maintained low defect rates on internal quality control audits and passed state exams.",
             "quotes": [
-              "Maintained a 0.4% post-closing defect rate on internal QC audits",
-              "zero compliance findings in two state exams"
+              "Maintained a 0.4% post-closing defect rate on internal QC audits across 2023 and 2024.",
+              "zero compliance findings in two state exams."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -144,7 +137,7 @@
             "criterionId": "c6",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Remote consultations via phone and video are supported by a stated pull-through rate metric.",
+            "reason": "Conducts remote consultations by phone and video with specific pull-through performance.",
             "quotes": [
               "Hold most borrower consultations by phone and Zoom; average pull-through rate of 78%."
             ],
@@ -155,7 +148,7 @@
             "criterionId": "c7",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Day-to-day use of Encompass and Salesforce is explicitly detailed within the experience section.",
+            "reason": "Uses Encompass and Salesforce day-to-day for loan origination and client management.",
             "quotes": [
               "Run every application in Encompass and manage follow-ups in Salesforce."
             ],
@@ -164,17 +157,14 @@
           }
         ],
         "topStrengths": [
-          "High volume residential origination with proven purchase and refinance experience",
-          "Strong verifiable track record of realtor referral network building",
-          "Excellent compliance record with low defect rates and clean state exams"
+          "High loan origination volume and unit count with steady growth",
+          "Strong documented compliance record with low defect rates and clean state audits",
+          "Proven referral pipeline generation through realtor partnerships"
         ],
-        "biggestGap": "No jumbo loan volume or specific metrics are mentioned despite being listed in the skills section.",
+        "biggestGap": "None identified against the confirmed requirements.",
         "transferableStrength": null,
-        "thingsToClarify": [
-          "Clarify the current split between purchase and refinance volume outside of 2024",
-          "Discuss specific jumbo loan experience if applicable"
-        ],
-        "oneLineReason": "The candidate has seven years of licensed residential origination experience with documented volume, compliance records, and established referral networks.",
+        "thingsToClarify": [],
+        "oneLineReason": "The candidate has seven years of documented residential mortgage origination experience with strong volume, active licenses, and clean compliance records.",
         "educationInstitutions": [
           "Carolina Coastal University"
         ]
@@ -183,33 +173,33 @@
       "outreach": {
         "questions": [
           {
-            "question": "Can you describe your hands-on experience with jumbo loans given the gap in your volume metrics?",
-            "targets": "Checks the gap on jumbo loan experience and specific metrics.",
-            "goodAnswer": "A good answer details specific jumbo loan files closed, underwriting guidelines navigated, and volume handled."
+            "question": "Could you walk through your specific strategies for maintaining a low post-closing defect rate while managing high loan volumes?",
+            "targets": "Checks the depth of compliance processes (TRID, RESPA) and quality control under pressure.",
+            "goodAnswer": "A good answer outlines specific pre-submission checklists, regular self-audits, communication practices with processors, and how they handle disclosures to ensure TRID and RESPA adherence without slowing down turnaround times."
           },
           {
-            "question": "What has been the typical historical split between purchase and refinance volume in your previous years?",
-            "targets": "Clarifies the purchase vs refinance volume split outside of 2024.",
-            "goodAnswer": "A good answer breaks down yearly production percentages between purchase and refinance with clear context."
+            "question": "How do you typically structure co-hosted homebuyer seminars or networking events to convert real estate agents into active referral partners?",
+            "targets": "Verifies the tactical execution of building and sustaining a realtor referral network.",
+            "goodAnswer": "A good answer details how they identify the right agent partners, the topics covered in seminars that attract first-time or move-up buyers, and the structured follow-up plan that turns attendees into repeat referral sources."
           },
           {
-            "question": "How do you manage documentation and pre-approval workflows during busy volume cycles?",
-            "targets": "Verifies process management and file cleanliness under high load.",
-            "goodAnswer": "A good answer outlines clear checklist steps, proactive communication, and LOS organization."
+            "question": "Can you describe a challenging scenario where a remote borrower consultation via Zoom or phone helped salvage a complex or falling-apart transaction?",
+            "targets": "Probes remote selling and advisory communication effectiveness and ability to build trust virtually.",
+            "goodAnswer": "A good answer provides an example of a difficult client situation addressed through video, showing active listening, clear explanation of financial options, and how they used digital screen-sharing to guide the borrower."
           },
           {
-            "question": "Describe a complex loan scenario where you had to balance strict compliance with meeting a tight closing deadline.",
-            "targets": "Validates compliance knowledge (TRID/RESPA) under pressure.",
-            "goodAnswer": "A good answer walks through a specific file challenge, compliance safeguards used, and a successful on-time closing."
+            "question": "How do you leverage Encompass and Salesforce together to streamline your workflow and prevent leads from falling through the cracks?",
+            "targets": "Tests daily proficiency and workflow integration between the loan origination system and CRM.",
+            "goodAnswer": "A good answer explains specific automation rules, task reminders, pipeline tracking stages, and data handoffs between Salesforce and Encompass that keep borrowers informed and shorten cycle times."
           }
         ],
         "inviteEmail": {
           "subject": "Interview Invitation: Mortgage Loan Officer Role",
-          "body": "Hi, Thank you for applying to the Mortgage Loan Officer position at [Company name]. We were impressed by your background and would like to invite you to an interview. Please let us know your availability from the following proposed times: [Proposed times]. Best regards, [Your name]"
+          "body": "Hi Dana,\n\nThank you for taking the time to share your background in mortgage origination with us. Your experience in building realtor referral networks and maintaining strong compliance metrics is impressive.\n\nWe would love to invite you to an interview to discuss the Mortgage Loan Officer position further.\n\nPlease let us know if any of the following proposed times work for you: [Proposed times]. If none of these suit your schedule, feel free to suggest an alternative.\n\nBest regards,\n\n[Your name]\n[Company name]"
         },
         "declineEmail": {
-          "subject": "Update regarding your application at [Company name]",
-          "body": "Hi, Thank you for taking the time to speak with us about the Mortgage Loan Officer role. We appreciate your interest in [Company name], but we have decided to move forward with other candidates whose profiles more closely align with our current needs. We wish you the best in your job search. Best regards, [Your name]"
+          "subject": "Update on your application with [Company name]",
+          "body": "Hi Dana,\n\nThank you for taking the time to connect with our team and discuss your background in mortgage origination.\n\nWhile we were impressed with your qualifications, we have decided to move forward with other candidates whose profiles more closely align with our current needs for the Mortgage Loan Officer role.\n\nWe genuinely appreciate your time and wish you the very best in your continued career.\n\nWarm regards,\n\n[Your name]\n[Company name]"
         }
       }
     },
@@ -238,9 +228,9 @@
             "criterionId": "c1",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Holds an active NMLS license and explicitly lists the ID.",
+            "reason": "Holds an active NMLS loan originator license in multiple states.",
             "quotes": [
-              "licensed loan originator (NMLS ID 2209871, licensed in Texas, Florida and Georgia)"
+              "licensed loan originator (NMLS ID 2209871, licensed in Texas, Florida and Georgia)."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -249,9 +239,10 @@
             "criterionId": "c2",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Over five years of residential mortgage origination experience with clear loan and volume numbers provided.",
+            "reason": "Has over five years of experience originating residential loans with specific volume and units closed.",
             "quotes": [
-              "Over the past five years I have closed 210 home loans"
+              "Over the past five years I have closed 210 home loans",
+              "Last year I funded $31 million across 104 loans."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -260,9 +251,9 @@
             "criterionId": "c3",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Demonstrates hands-on work with conventional, FHA, VA, and jumbo loans.",
+            "reason": "Demonstrates hands-on origination of conventional, FHA, VA, and jumbo loans.",
             "quotes": [
-              "About a third were VA loans for military families near Fort Cavazos",
+              "About a third were VA loans for military families",
               "I also close conventional and FHA loans and have done a handful of jumbo deals."
             ],
             "unverified": false,
@@ -272,9 +263,10 @@
             "criterionId": "c4",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Built active referral relationships with builders and agents producing measurable business.",
+            "reason": "Built structured referral pipelines with builders and agents that produced business and improved metrics.",
             "quotes": [
-              "Most of my business comes from two builders and a dozen agents."
+              "Most of my business comes from two builders and a dozen agents.",
+              "I set up a weekly pipeline call with each builder's sales team"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -283,7 +275,7 @@
             "criterionId": "c5",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Shows evidence of maintaining compliant files through passing quarterly audits without repeat findings.",
+            "reason": "Passed quarterly compliance audits without repeat findings.",
             "quotes": [
               "Our compliance team audited my files quarterly; I passed every audit without a repeat finding."
             ],
@@ -294,9 +286,10 @@
             "criterionId": "c6",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Provides specific examples of remote selling and client communication via video and text with strong satisfaction scores.",
+            "reason": "Conducts remote selling using video calls and digital communication with high borrower satisfaction scores.",
             "quotes": [
-              "I do almost everything remotely: video calls for application reviews, e-signatures, and text updates."
+              "I do almost everything remotely: video calls for application reviews, e-signatures, and text updates.",
+              "Borrowers rate me 4.9 out of 5 in post-closing surveys"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -305,7 +298,7 @@
             "criterionId": "c7",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Details daily hands-on usage of specific LOS tools and CRMs.",
+            "reason": "Lists specific day-to-day experience using Encompass LOS and Total Expert CRM.",
             "quotes": [
               "Byte LOS, then Encompass since 2022. Total Expert CRM."
             ],
@@ -314,17 +307,16 @@
           }
         ],
         "topStrengths": [
-          "Consistent high volume of residential loan originations across multiple loan types",
-          "Strong remote advisory skills backed by high customer satisfaction ratings",
-          "Established referral pipeline with builders and agents"
+          "Strong closing volume and production history",
+          "Active builder and agent referral pipeline generation",
+          "Proven remote client advisory and high satisfaction ratings"
         ],
-        "biggestGap": "Licensure is currently limited to Texas, Florida, and Georgia, which may require licensing in additional states depending on remote territory assignments.",
+        "biggestGap": "License is currently limited to Texas, Florida, and Georgia, which may require licensing expansion depending on remote coverage needs.",
         "transferableStrength": null,
         "thingsToClarify": [
-          "Verify the specific states currently covered by active NMLS licensing",
-          "Confirm details on the scale of jumbo loan production"
+          "Verify exact licensing transfer timelines if needed for non-licensed states"
         ],
-        "oneLineReason": "The candidate has five years of direct residential mortgage origination experience with strong verified volume, active NMLS licensing, and proven remote sales performance.",
+        "oneLineReason": "The candidate has five years of solid residential mortgage origination experience with strong volume, verified loan program knowledge, and established referral pipelines.",
         "educationInstitutions": [
           "Central Plains Community College"
         ]
@@ -333,39 +325,39 @@
       "outreach": {
         "questions": [
           {
-            "question": "Your current NMLS licensing covers Texas, Florida, and Georgia. Given that our remote mortgage loan officer role may require originating loans across a broader national footprint, what is your plan and timeline for obtaining additional state licenses if assigned to new territories?",
-            "targets": "Checks licensure limitations and ability to obtain required state licenses beyond TX, FL, and GA within 60 days.",
-            "goodAnswer": "A strong answer clearly details current active licenses, specifies a realistic timeline and process for testing or reciprocity in new states, and demonstrates an understanding of state-specific mortgage regulations."
+            "question": "Given that your current NMLS licenses are held in Texas, Florida, and Georgia, what is your plan for obtaining licenses in other states should our remote coverage require it, and what has been your typical turnaround time for adding new state licenses in the past?",
+            "targets": "Licensing expansion timelines and ability to operate in additional remote jurisdictions beyond TX, FL, and GA.",
+            "goodAnswer": "A strong answer outlines a clear understanding of the pre-licensing education, test requirements if applicable, or endorsement processes, and provides a realistic timeline (typically 30 to 60 days) based on prior multi-state licensing experience."
           },
           {
-            "question": "You mentioned closing a handful of jumbo deals alongside your conventional and FHA volume. Could you walk me through the specific underwriting and guideline challenges you encountered on your most recent jumbo loan, and how you managed client expectations during that process?",
-            "targets": "Verifies the depth of hands-on experience with jumbo loans, which were mentioned only generally.",
-            "goodAnswer": "A strong answer provides a specific case study of a jumbo loan, detailing asset verification, reserve requirements, debt-to-income ratios, and how they successfully guided the borrower through underwriting."
+            "question": "Can you walk through your specific workflow for managing remote document collection and compliance disclosures under TRID to ensure zero repeat findings during quarterly audits?",
+            "targets": "Compliance accuracy and remote execution quality for regulatory requirements like TRID and RESPA.",
+            "goodAnswer": "A strong answer details specific checklists, automated reminders in the CRM or LOS, and proactive review steps taken prior to initial disclosures and closing to prevent compliance defects."
           },
           {
-            "question": "You noted passing quarterly compliance audits without repeat findings. Can you share an example of a potential TRID or RESPA compliance issue you caught and resolved prior to loan closing, and how your workflow prevents these errors?",
-            "targets": "Probes deeper into compliance practices, file quality control, and adherence to regulations like TRID and RESPA.",
-            "goodAnswer": "A strong answer highlights a proactive catch on a disclosure timeline or fee variance, explaining the systematic check put in place to ensure ongoing adherence."
+            "question": "When structuring jumbo or VA loans remotely, how do you handle complex borrower income or asset verification via video and digital channels to maintain a high conversion rate?",
+            "targets": "Hands-on loan program knowledge combined with remote selling and advisory skills for complex loan types.",
+            "goodAnswer": "A strong answer explains the digital tools used for secure document upload, how potential hurdles are anticipated during the initial video consultation, and how borrowers are guided through underwriting conditions seamlessly."
           },
           {
-            "question": "With your heavy reliance on two builders and a dozen agents for referral business, how do you plan to scale or adapt this pipeline when transitioning to a fully remote environment with a new regional footprint where you do not yet have established local partnerships?",
-            "targets": "Assesses how transferable the referral building strategy is to a new remote territory without existing local real estate connections.",
-            "goodAnswer": "A strong answer outlines a repeatable framework for networking with real estate professionals virtually, leveraging CRM tools like Total Expert to nurture new referral partners, and past examples of expanding a network into new markets."
+            "question": "Can you describe the specific process you use with real estate agents and builders to maintain weekly pipeline alignment and keep referral conversion high in a remote environment?",
+            "targets": "Referral pipeline building methodology and partnership maintenance without physical proximity.",
+            "goodAnswer": "A strong answer outlines structured meeting agendas, shared dashboard transparency, and value-add marketing support provided to partners via digital channels to keep deal flow consistent."
           }
         ],
         "inviteEmail": {
-          "subject": "Invitation to interview for Mortgage Loan Officer role",
-          "body": "Hello, Thank you for your application for the Mortgage Loan Officer position at [Company name]. We were impressed by your background in residential mortgage origination and remote lending. We would love to schedule a conversation to discuss your experience and explore this opportunity further. Please let us know your availability from the following [Proposed times], or suggest another time that works for you. Best regards, [Your name] [Company name]"
+          "subject": "Interview Invitation: Mortgage Loan Officer Role",
+          "body": "Hi Marcus,\n\nThank you for applying for the Mortgage Loan Officer position. We were impressed by your background in originating residential loans and managing digital pipelines.\n\nWe would like to invite you to a conversation to discuss your experience, your approach to remote loan origination, and how you handle multi-state licensing.\n\nPlease let us know your availability from the following proposed times: [Proposed times].\n\nBest regards,\n\n[Your name]\n[Company name]"
         },
         "declineEmail": {
-          "subject": "Update on your application for Mortgage Loan Officer",
-          "body": "Hello, Thank you for taking the time to apply and speak with us about the Mortgage Loan Officer position at [Company name]. We appreciate the opportunity to learn about your background in residential lending. While your qualifications are strong, we have decided to move forward with other candidates whose profiles more closely align with our current operational needs for this specific opening. We wish you the very best in your job search and future professional endeavors. Best regards, [Your name] [Company name]"
+          "subject": "Update on your application with [Company name]",
+          "body": "Hi Marcus,\n\nThank you for taking the time to share your background and experience with us for the Mortgage Loan Officer position.\n\nWhile we were impressed with your qualifications, we have decided to move forward with other candidates whose profiles more closely align with our current operational focus.\n\nWe wish you the very best in your job search and future professional endeavors.\n\nBest regards,\n\n[Your name]\n[Company name]"
         }
       }
     },
     {
       "fileName": "03-priya-natarajan.txt",
-      "name": "03-priya-natarajan.txt",
+      "name": "Priya Natarajan",
       "contact": {
         "emails": [
           "priya.natarajan@example.com"
@@ -382,15 +374,15 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
-        "headline": "Mortgage Loan Officer (Remote)",
+        "candidateName": "Priya Natarajan",
+        "headline": "Mortgage Loan Officer",
         "totalYearsExperience": 6,
         "criteria": [
           {
             "criterionId": "c1",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "The resume lists an active NMLS license number and multiple state licenses.",
+            "reason": "The candidate explicitly lists an active NMLS license number and multiple state licenses.",
             "quotes": [
               "NMLS 1977450 · Licensed: AZ, CA, CO, NV, WA"
             ],
@@ -401,7 +393,7 @@
             "criterionId": "c2",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "The candidate has six years of residential mortgage experience and closed numerous loans.",
+            "reason": "The resume shows six years of residential mortgage origination with specific closed loan volumes.",
             "quotes": [
               "6 years originating residential mortgages",
               "Closed 138 purchase and refinance loans totalling $52M since 2020"
@@ -413,9 +405,9 @@
             "criterionId": "c3",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Hands-on work with conventional, FHA, VA, and jumbo loan programs is clearly detailed.",
+            "reason": "Hands-on work with conventional, FHA, VA, and jumbo loans is clearly demonstrated through specific duties and volume breakdown.",
             "quotes": [
-              "Handle conventional, FHA, VA and jumbo programmes"
+              "Handle conventional, FHA, VA and jumbo programmes; jumbo was 22% of 2024 volume"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -424,7 +416,7 @@
             "criterionId": "c4",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "The candidate actively partners with CPA firms and financial planners to drive funded loans.",
+            "reason": "The candidate has built active referral partnerships with CPA firms and financial planners that produced funded loans.",
             "quotes": [
               "Partner with 3 CPA firms and 1 financial planning practice for referrals (19 funded loans in 2024)"
             ],
@@ -435,9 +427,9 @@
             "criterionId": "c5",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Files are kept TRID-compliant with recognized high QC scores.",
+            "reason": "Files are kept TRID-compliant and the candidate achieved top QC score recognition.",
             "quotes": [
-              "Keep all files TRID-compliant; selected for \"clean file\" recognition in 2023"
+              "Keep all files TRID-compliant; selected for \"clean file\" recognition in 2023 (top 5% QC score)"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -446,7 +438,7 @@
             "criterionId": "c6",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Remote consultations and sales are conducted via video with clear performance outcomes.",
+            "reason": "The candidate documents conducting remote consultations via video call with strong conversion results.",
             "quotes": [
               "Run consultations over Google Meet in English and Spanish; 85% of applications started from a video call"
             ],
@@ -455,9 +447,9 @@
           },
           {
             "criterionId": "c7",
-            "rating": 4,
+            "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Specific loan origination systems and CRM tools are detailed as part of daily work.",
+            "reason": "Specific loan origination and CRM systems are listed as part of daily work.",
             "quotes": [
               "Encompass, Jungo CRM, Arive"
             ],
@@ -466,16 +458,14 @@
           }
         ],
         "topStrengths": [
-          "Extensive experience in residential mortgage origination with strong funded volume.",
-          "Demonstrated expertise in building referral pipelines with CPAs and planners.",
-          "High file compliance standards and recognition for clean QC audits."
+          "Extensive experience in remote residential mortgage origination with documented volume.",
+          "Strong track record in referral pipeline building with CPAs and financial planners.",
+          "Demonstrated compliance focus with high quality control scores."
         ],
-        "biggestGap": "No major gaps identified relative to the core requirements.",
+        "biggestGap": "None significant for the core role requirements.",
         "transferableStrength": null,
-        "thingsToClarify": [
-          "Verify exact current production volumes over the trailing twelve months."
-        ],
-        "oneLineReason": "The candidate meets all must-have and nice-to-have criteria with solid metrics in volume, compliance, and remote origination.",
+        "thingsToClarify": [],
+        "oneLineReason": "Priya Natarajan brings six years of documented remote loan origination experience, strong referral partnerships, and verified compliance performance.",
         "educationInstitutions": [
           "Pacific Mesa University"
         ]
@@ -484,39 +474,39 @@
       "outreach": {
         "questions": [
           {
-            "question": "Can you walk us through your exact production volumes and closed units over the trailing twelve months?",
-            "targets": "Verify exact current production volumes over the trailing twelve months as noted in things to clarify.",
-            "goodAnswer": "A strong answer clearly breaks down the total volume, number of units closed, and product mix over the last twelve months with specific metrics."
+            "question": "Can you walk us through a complex jumbo loan file you originated where you had to navigate unique debt-to-income or asset verification hurdles?",
+            "targets": "Validates the hands-on experience with jumbo loans and problem-solving in complex underwriting scenarios.",
+            "goodAnswer": "A strong answer details a specific scenario, explaining the calculation of complex liquidity or income streams, how guidelines were met, and the successful closing outcome."
           },
           {
-            "question": "How do you manage your active state licenses to ensure continued compliance across multiple jurisdictions?",
-            "targets": "Verifies active NMLS maintenance and multi-state compliance processes.",
-            "goodAnswer": "A strong answer details continuing education tracking, annual renewals, and adherence to state-specific regulations for all held licenses."
+            "question": "How do you manage your outreach to your CPA and financial planning partners to keep that referral pipeline consistently productive?",
+            "targets": "Explores the depth of the referral relationship-building process and how partnerships are maintained over time.",
+            "goodAnswer": "A good answer outlines a structured cadence of communication, providing value-add updates on market rates, and understanding their clients' specific tax or financial planning cycles."
           },
           {
-            "question": "Could you describe a complex file where you had to navigate strict TRID compliance guidelines while keeping the borrower on track for closing?",
-            "targets": "Checks the depth of compliance knowledge (TRID, RESPA) and file management capabilities.",
-            "goodAnswer": "A strong answer outlines a specific scenario involving potential disclosure timing issues or fee tolerances, the steps taken to stay compliant, and a successful on-time closing."
+            "question": "What specific steps do you take within Encompass and Arive during the initial application phase to ensure TRID and disclosure compliance right from the start?",
+            "targets": "Verifies daily workflows for maintaining clean, compliant loan files in the specified LOS systems.",
+            "goodAnswer": "A strong answer highlights proactive checklist usage, automated fee tracking, and pre-disclosure audits to prevent defects."
           },
           {
-            "question": "What strategies have you found most effective when converting remote video consultations into completed mortgage applications?",
-            "targets": "Verifies remote selling techniques and client communication effectiveness.",
-            "goodAnswer": "A strong answer discusses screen-sharing financial scenarios, building rapport via video, addressing borrower objections proactively, and following up using CRM workflows."
+            "question": "When conducting remote consultations over video calls, how do you build rapport quickly and guide first-time homebuyers through the application process?",
+            "targets": "Assesses remote selling technique and communication effectiveness over video platforms.",
+            "goodAnswer": "A good answer describes active listening, screen-sharing to simplify complex disclosures, and tailoring the presentation style to the client's financial literacy level."
           }
         ],
         "inviteEmail": {
-          "subject": "Invitation to interview for Mortgage Loan Officer role",
-          "body": "Hi, Thank you for applying to the Mortgage Loan Officer position at [Company name]. We were very impressed with your background in residential mortgage origination and remote client advisory. We would love to schedule an introductory conversation to learn more about your experience. Please let us know your availability from the following proposed times: [Proposed times]. Best regards, [Your name]"
+          "subject": "Interview Invitation: Mortgage Loan Officer Role",
+          "body": "Hi Candidate,\n\nThank you for applying for the Mortgage Loan Officer position. We were very impressed by your background in residential mortgage origination and your strong compliance record.\n\nWe would love to invite you to a conversation to discuss your experience further. Please let us know if any of the following proposed times work for you: [Proposed times].\n\nWe look forward to speaking with you.\n\nBest regards,\n\n[Your name]\n[Company name]"
         },
         "declineEmail": {
           "subject": "Update on your application with [Company name]",
-          "body": "Hi, Thank you for taking the time to speak with us and share your background in mortgage origination. While we appreciate your interest in [Company name], we have decided to move forward with other candidates whose current focus aligns more closely with our immediate business needs. We wish you the best in your professional endeavors. Best regards, [Your name]"
+          "body": "Hi Candidate,\n\nThank you for taking the time to share your background and experience with us for the Mortgage Loan Officer role. We appreciate the effort you put into our interview process.\n\nWhile your skills are impressive, we have decided to move forward with other candidates whose profiles more closely align with our current needs for this opening.\n\nWe wish you the very best in your job search and future professional endeavors.\n\nWarm regards,\n\n[Your name]\n[Company name]"
         }
       }
     },
     {
       "fileName": "04-tomas-herrera.txt",
-      "name": "04-tomas-herrera.txt",
+      "name": "Tomás Herrera",
       "contact": {
         "emails": [
           "tomas.herrera@example.com"
@@ -531,17 +521,17 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
-        "headline": "Relationship Manager",
+        "candidateName": "Tomás Herrera",
+        "headline": "Relationship Manager transitioning to residential mortgage lending",
         "totalYearsExperience": 8,
         "criteria": [
           {
             "criterionId": "c1",
             "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "The candidate has passed the SAFE MLO exam and applied for a licence, which is currently in review.",
+            "reason": "The candidate has passed the SAFE MLO exam and has a licence application in review.",
             "quotes": [
-              "passed the SAFE MLO national exam in November 2026 and my NMLS licence application is in review."
+              "passed the SAFE MLO national exam in November 2026 and my NMLS licence application is in review"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -550,7 +540,7 @@
             "criterionId": "c2",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "The candidate has banking experience and referred mortgages, but does not show direct residential mortgage origination experience.",
+            "reason": "The candidate has not directly originated residential loans, but has referred clients to an in-house mortgage team.",
             "quotes": [
               "Referred 57 clients to our in-house mortgage team in 2024; 41 of those loans closed"
             ],
@@ -559,10 +549,12 @@
           },
           {
             "criterionId": "c3",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "There is no evidence of hands-on work with conventional, FHA, VA, USDA, or jumbo loan products.",
-            "quotes": [],
+            "rating": 1,
+            "evidenceStatus": "shown",
+            "reason": "The candidate has learned to read credit reports and tax returns for self-employed clients, but lacks direct hands-on work with specific loan programs.",
+            "quotes": [
+              "learned to read credit reports, pay stubs and tax returns for self-employed clients"
+            ],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -570,9 +562,9 @@
             "criterionId": "c4",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "The candidate successfully built referral relationships with local CPAs and real estate brokerages resulting in new business.",
+            "reason": "The candidate built referral relationships with local CPAs and real estate brokerages that generated consistent business.",
             "quotes": [
-              "Built referral relationships with 6 local CPAs and 2 real estate brokerages that sent me new banking clients every month."
+              "Built referral relationships with 6 local CPAs and 2 real estate brokerages that sent me new banking clients every month"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -581,7 +573,7 @@
             "criterionId": "c5",
             "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "The candidate completed compliance training and achieved zero exceptions in branch audits.",
+            "reason": "The candidate completed annual compliance training and achieved zero exceptions in branch audits, though not specifically within mortgage operations.",
             "quotes": [
               "Completed BSA/AML, fair lending and UDAAP compliance training each year; zero exceptions in branch audits."
             ],
@@ -592,7 +584,7 @@
             "criterionId": "c6",
             "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "The candidate conducted client reviews remotely by phone and Microsoft Teams.",
+            "reason": "The candidate conducts most client reviews by phone and Microsoft Teams.",
             "quotes": [
               "Hold most client reviews by phone and Microsoft Teams."
             ],
@@ -603,7 +595,7 @@
             "criterionId": "c7",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "The candidate lists CRM and banking tools in skills but does not demonstrate daily use of a dedicated loan origination system.",
+            "reason": "The candidate lists Salesforce CRM and nCino, but does not detail day-to-day usage of a loan origination system.",
             "quotes": [
               "Salesforce CRM, nCino"
             ],
@@ -613,16 +605,17 @@
         ],
         "topStrengths": [
           "Strong background in retail and small-business banking client management",
-          "Proven track record of building referral partnerships with CPAs and brokerages",
-          "Passed the SAFE MLO exam with a pending licence application"
+          "Proven track record of building referral partnerships with CPAs and real estate brokerages",
+          "Passed the SAFE MLO exam and actively pursuing licensure"
         ],
-        "biggestGap": "Lack of direct residential mortgage origination experience and hands-on loan program processing.",
-        "transferableStrength": "Extensive banking experience with credit analysis, client advisory, and referral generation.",
+        "biggestGap": "Lacks direct experience as a primary residential mortgage loan originator closing loans independently.",
+        "transferableStrength": "Experience managing client deposits, loans, and referral pipelines in retail banking.",
         "thingsToClarify": [
-          "Current status of the NMLS licence application approval",
-          "Specific familiarity with residential loan guidelines such as conventional, FHA, or VA"
+          "Current status of the NMLS licence application",
+          "Familiarity with specific loan origination systems like Encompass",
+          "Hands-on familiarity with conventional, FHA, VA, USDA, or jumbo loan guidelines"
         ],
-        "oneLineReason": "The candidate brings strong banking and referral-building skills with a pending MLO licence, but lacks direct experience originating residential mortgages.",
+        "oneLineReason": "The candidate has a strong banking and referral-building background with an in-progress NMLS licence, but lacks direct experience originating residential mortgages.",
         "educationInstitutions": []
       },
       "flags": [],
@@ -630,7 +623,7 @@
     },
     {
       "fileName": "05-aisha-bello.txt",
-      "name": "AISHA BELLO",
+      "name": "Aisha Bello",
       "contact": {
         "emails": [
           "aisha.bello@example.com"
@@ -645,7 +638,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": "AISHA BELLO",
+        "candidateName": "Aisha Bello",
         "headline": "Buyer's Agent",
         "totalYearsExperience": 6,
         "criteria": [
@@ -653,7 +646,7 @@
             "criterionId": "c1",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "The candidate does not hold an active NMLS license currently and plans to start pre-licensing education in 2027.",
+            "reason": "The candidate does not currently hold an NMLS license and plans to start pre-licensing education in January 2027.",
             "quotes": [
               "Planning to start NMLS pre-licensing education in January 2027."
             ],
@@ -662,12 +655,10 @@
           },
           {
             "criterionId": "c2",
-            "rating": 1,
-            "evidenceStatus": "shown",
-            "reason": "The candidate has real estate sales experience representing buyers to closing, but lacks direct residential mortgage origination experience.",
-            "quotes": [
-              "Represented 94 buyers to closing, 60% of them first-time buyers using FHA or conventional 3% down loans."
-            ],
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "Experience is in real estate sales rather than residential mortgage origination.",
+            "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -675,9 +666,9 @@
             "criterionId": "c3",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Familiarity with loan types comes from working with loan officers as an agent rather than originating them.",
+            "reason": "Familiarity with FHA or conventional loans is mentioned via buyer representation rather than direct loan origination.",
             "quotes": [
-              "working daily with 8 different loan officers."
+              "60% of them first-time buyers using FHA or conventional 3% down loans."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -686,7 +677,7 @@
             "criterionId": "c4",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Demonstrated strong referral pipeline building in a real estate sales context.",
+            "reason": "Built a strong referral base with past clients and local lenders.",
             "quotes": [
               "Built a referral base of past clients and local lenders; 45% of my 2024 deals came from referrals."
             ],
@@ -697,7 +688,7 @@
             "criterionId": "c5",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No evidence of managing loan compliance, TRID, RESPA, or lending audits.",
+            "reason": "There is no mention of mortgage compliance tasks or audits.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -706,7 +697,7 @@
             "criterionId": "c6",
             "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "Experience conducting virtual consultations for out-of-state clients.",
+            "reason": "Conducted virtual home tours and video consultations for clients.",
             "quotes": [
               "Ran virtual home tours and video consultations for out-of-state relocating buyers."
             ],
@@ -717,26 +708,26 @@
             "criterionId": "c7",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Lists a general CRM and document tool, but lacks loan origination system experience.",
+            "reason": "Lists a general CRM tool but lacks experience with a loan origination system.",
             "quotes": [
-              "Follow Up Boss CRM, DocuSign"
+              "Follow Up Boss CRM"
             ],
             "unverified": false,
             "droppedQuotes": 0
           }
         ],
         "topStrengths": [
-          "Extensive experience guiding buyers through the home financing and closing process",
-          "Strong track record of building referral pipelines",
-          "Familiarity with first-time buyer loan programs from the real estate side"
+          "Extensive experience in buyer representation and guiding clients through financing",
+          "Proven track record of building referral networks",
+          "Familiarity with remote communication tools and client consultations"
         ],
         "biggestGap": "Lacks an active NMLS license and direct residential mortgage origination experience.",
-        "transferableStrength": "Deep understanding of the buyer journey, pre-approval processes, and client communication gained from six years as a real estate agent.",
+        "transferableStrength": "Extensive real estate background providing familiarity with homebuying financing, borrower guidance, and referral building.",
         "thingsToClarify": [
-          "Timeline for obtaining the NMLS license given the 2027 study plan",
-          "Specific familiarity with underwriting guidelines versus buyer-side document gathering"
+          "Timeline for obtaining the NMLS license",
+          "Depth of hands-on knowledge with loan underwriting guidelines"
         ],
-        "oneLineReason": "The candidate brings strong client management and referral-building skills from real estate sales, but needs to acquire an NMLS license and mortgage origination experience.",
+        "oneLineReason": "The candidate has strong client advisory and referral-building skills from real estate sales, but currently lacks an NMLS license and direct mortgage origination experience.",
         "educationInstitutions": []
       },
       "flags": [],
@@ -744,7 +735,7 @@
     },
     {
       "fileName": "06-kyle-brandt.txt",
-      "name": "06-kyle-brandt.txt",
+      "name": "Kyle Brandt",
       "contact": {
         "emails": [
           "kyle.brandt@example.com"
@@ -759,7 +750,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Kyle Brandt",
         "headline": "Sales Associate",
         "totalYearsExperience": 5,
         "criteria": [
@@ -767,7 +758,7 @@
             "criterionId": "c1",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "NMLS is listed in core competencies but no active licence details or acquisition timeline are provided.",
+            "reason": "NMLS is listed in the core competencies without explicit proof of an active license.",
             "quotes": [
               "NMLS"
             ],
@@ -778,7 +769,7 @@
             "criterionId": "c2",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no mention of residential mortgage origination roles, volumes, or units closed.",
+            "reason": "There is no record of residential mortgage origination experience.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -787,21 +778,19 @@
             "criterionId": "c3",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Loan programs like FHA, VA, USDA, and jumbo are only listed in the core competencies section.",
+            "reason": "Loan programs are only mentioned in the skills list without hands-on work details.",
             "quotes": [
-              "FHA, VA, USDA, jumbo loans"
+              "FHA, VA, USDA, jumbo loans, conventional loans"
             ],
             "unverified": false,
             "droppedQuotes": 0
           },
           {
             "criterionId": "c4",
-            "rating": 1,
-            "evidenceStatus": "shown",
-            "reason": "Realtor referrals are mentioned in skills but no actual referral pipeline building or results are demonstrated.",
-            "quotes": [
-              "realtor referrals"
-            ],
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "Referral pipeline building is mentioned only as a skill keyword.",
+            "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -809,7 +798,7 @@
             "criterionId": "c5",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Compliance regulations such as TRID and RESPA appear only in the skills list.",
+            "reason": "Compliance terms appear in skills but there is no evidence of file management or audits.",
             "quotes": [
               "TRID, RESPA, HMDA, fair lending"
             ],
@@ -818,10 +807,12 @@
           },
           {
             "criterionId": "c6",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "No evidence of remote selling and communication specifically for mortgage advising.",
-            "quotes": [],
+            "rating": 1,
+            "evidenceStatus": "shown",
+            "reason": "Customer service and sales roles are listed, but not specifically remote mortgage selling.",
+            "quotes": [
+              "Helped customers choose products and sign up for store credit cards."
+            ],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -829,27 +820,25 @@
             "criterionId": "c7",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Encompass and Salesforce are listed among core competencies without work context.",
+            "reason": "Encompass and Salesforce are listed as core competencies without application context.",
             "quotes": [
-              "Encompass",
-              "Salesforce"
+              "Encompass, Calyx Point, Byte, Salesforce"
             ],
             "unverified": false,
             "droppedQuotes": 0
           }
         ],
         "topStrengths": [
-          "Retail sales target achievement",
-          "Customer service background",
-          "Familiarity with mortgage terminology"
+          "Customer service experience",
+          "Retail sales target achievement"
         ],
-        "biggestGap": "Lack of actual residential mortgage origination experience and closed loan volume.",
-        "transferableStrength": "General retail sales and customer support experience from non-mortgage roles.",
+        "biggestGap": "Lack of direct residential mortgage origination and loan closing experience.",
+        "transferableStrength": "General sales and customer service skills from retail and call center environments.",
         "thingsToClarify": [
-          "Confirm whether the candidate holds an active NMLS licence.",
-          "Verify any hands-on mortgage origination experience not detailed on the resume."
+          "Confirm status and validity of NMLS license.",
+          "Clarify actual hands-on mortgage origination experience versus listed competencies."
         ],
-        "oneLineReason": "The candidate has retail sales experience and lists mortgage competencies, but lacks demonstrated residential mortgage origination experience.",
+        "oneLineReason": "The candidate has retail sales and customer service background but lacks direct mortgage origination experience.",
         "educationInstitutions": []
       },
       "flags": [],
@@ -857,7 +846,7 @@
     },
     {
       "fileName": "07-jordan-pike.txt",
-      "name": "07-jordan-pike.txt",
+      "name": "Jordan Pike",
       "contact": {
         "emails": [
           "jordan.pike@example.com"
@@ -872,7 +861,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Jordan Pike",
         "headline": "Loan Processor",
         "totalYearsExperience": 1,
         "criteria": [
@@ -880,19 +869,17 @@
             "criterionId": "c1",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no mention of an NMLS license in the resume.",
+            "reason": "There is no mention of an NMLS license or the ability to obtain one.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
           },
           {
             "criterionId": "c2",
-            "rating": 1,
-            "evidenceStatus": "shown",
-            "reason": "The candidate has 1 year of experience as a loan processor but lacks the 2+ years of loan origination experience.",
-            "quotes": [
-              "Loan Processor with 1 year of mortgage operations experience."
-            ],
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "The candidate has experience as a loan processor rather than originating residential loans.",
+            "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -900,9 +887,9 @@
             "criterionId": "c3",
             "rating": 1,
             "evidenceStatus": "shown",
-            "reason": "Mentions handling documents for conventional loans in a processing support capacity rather than originating multiple loan programs.",
+            "reason": "Lists conventional loans in the context of processing documents rather than hands-on origination work.",
             "quotes": [
-              "Collect borrower documents and order appraisals and title for conventional loans."
+              "conventional loans"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -911,7 +898,7 @@
             "criterionId": "c4",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no mention of building referral relationships.",
+            "reason": "No mention of building referral pipelines with realtors or builders.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -920,7 +907,7 @@
             "criterionId": "c5",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "Compliance metrics or specific file regulations are not mentioned.",
+            "reason": "Compliance, TRID, RESPA, or defect rates are not mentioned.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -929,7 +916,7 @@
             "criterionId": "c6",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "Remote client advisory and sales are not mentioned.",
+            "reason": "No evidence of remote selling and advising clients by phone or video.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -938,26 +925,25 @@
             "criterionId": "c7",
             "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "Experience using Encompass is listed, though in a processing context rather than day-to-day origination.",
+            "reason": "Mentions updating loan status in Encompass during daily processing work.",
             "quotes": [
-              "Update loan status in Encompass for the loan officers I support."
+              "Update loan status in Encompass"
             ],
             "unverified": false,
             "droppedQuotes": 0
           }
         ],
         "topStrengths": [
-          "Mortgage operations experience",
           "Familiarity with loan processing tasks",
-          "Encompass system exposure"
+          "Experience using Encompass"
         ],
-        "biggestGap": "Lacks 2+ years of residential mortgage origination experience and an active NMLS license.",
-        "transferableStrength": "Administrative and loan processing background provides foundational knowledge of mortgage file handling.",
+        "biggestGap": "Lacks required residential loan origination experience and an NMLS license.",
+        "transferableStrength": "Administrative and organizational skills from insurance agency and mortgage operations.",
         "thingsToClarify": [
-          "Details regarding the incomplete college coursework",
-          "Plans for obtaining an NMLS license"
+          "Does the candidate hold an active NMLS license or plan to obtain one?",
+          "Details on timeline for college coursework"
         ],
-        "oneLineReason": "The candidate has mortgage processing experience but lacks the required loan origination background and NMLS license.",
+        "oneLineReason": "The candidate brings mortgage processing and Encompass experience but lacks the required residential loan origination background and NMLS license.",
         "educationInstitutions": []
       },
       "flags": [
@@ -967,7 +953,7 @@
     },
     {
       "fileName": "08-elaine-morrow.txt",
-      "name": "08-elaine-morrow.txt",
+      "name": "Elaine Morrow",
       "contact": {
         "emails": [
           "elaine.morrow@example.com"
@@ -982,15 +968,15 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Elaine Morrow",
         "headline": "Mortgage executive with 20 years in residential lending",
         "totalYearsExperience": 20,
         "criteria": [
           {
             "criterionId": "c1",
-            "rating": 1,
+            "rating": 2,
             "evidenceStatus": "shown",
-            "reason": "The resume lists an NMLS licence, but notes it has been inactive since 2015.",
+            "reason": "The candidate has a past NMLS licence that has been inactive since 2015, meaning a reactivations process would be required.",
             "quotes": [
               "NMLS #384112 (inactive since 2015; licensed MLO 2006 - 2015)"
             ],
@@ -1001,10 +987,9 @@
             "criterionId": "c2",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "The candidate has extensive residential mortgage origination experience spanning multiple roles and high annual volumes.",
+            "reason": "The candidate shows extensive residential origination history with specific volumes and annual production amounts.",
             "quotes": [
-              "personally originating $35M to $40M per year",
-              "Originated conventional and FHA purchase loans"
+              "personally originating $35M to $40M per year in conventional, FHA and VA loans."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -1013,9 +998,9 @@
             "criterionId": "c3",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Hands-on work with conventional, FHA, and VA loans is demonstrated through personal origination and branch management roles.",
+            "reason": "Hands-on work with conventional, FHA, and VA loans is explicitly detailed in past origination roles.",
             "quotes": [
-              "conventional, FHA and VA loans"
+              "personally originating $35M to $40M per year in conventional, FHA and VA loans."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -1024,7 +1009,7 @@
             "criterionId": "c4",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Built realtor and builder partnerships that generated the majority of branch purchase volume.",
+            "reason": "The candidate built realtor and builder partnerships that drove branch purchase volume.",
             "quotes": [
               "Built realtor and builder partnerships that generated the majority of branch purchase volume."
             ],
@@ -1035,7 +1020,7 @@
             "criterionId": "c5",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Oversaw compliance for the region with documented success in passing exams.",
+            "reason": "Managed regional compliance and passed state and CFPB exams.",
             "quotes": [
               "Oversaw compliance for the region; region passed every state and CFPB exam during my tenure."
             ],
@@ -1044,9 +1029,9 @@
           },
           {
             "criterionId": "c6",
-            "rating": 0,
+            "rating": 1,
             "evidenceStatus": "not_mentioned",
-            "reason": "Remote selling and communication by phone or video is not mentioned.",
+            "reason": "There is no specific mention of remote selling methods like phone or video communication.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1055,7 +1040,7 @@
             "criterionId": "c7",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Rolled out Encompass and a Salesforce-based CRM across all branches.",
+            "reason": "Rolled out Encompass and a CRM across branches.",
             "quotes": [
               "Rolled out Encompass and a Salesforce-based CRM across all branches."
             ],
@@ -1064,17 +1049,17 @@
           }
         ],
         "topStrengths": [
-          "Extensive experience in residential lending and loan origination",
-          "Strong track record in compliance and passing regulatory exams",
-          "Proven success in building referral partnerships and managing high volume"
+          "Extensive residential lending and origination background",
+          "Proven compliance record passing audits and exams",
+          "Experience implementing LOS and CRM systems"
         ],
-        "biggestGap": "The NMLS licence is currently inactive, requiring reactivation or completion of requirements for an active status.",
+        "biggestGap": "The NMLS licence has been inactive since 2015, requiring reinstatement or reactivation.",
         "transferableStrength": null,
         "thingsToClarify": [
-          "Process and timeline for reactivating the NMLS licence",
-          "Recent direct production figures since moving into branch and regional management roles"
+          "Status of the NMLS licence reinstatement process",
+          "Recent personal origination volumes vs management duties in the latest role"
         ],
-        "oneLineReason": "The candidate brings extensive high-level mortgage and leadership experience, though the NMLS licence is currently inactive.",
+        "oneLineReason": "The candidate brings extensive multi-decade leadership and origination experience, though the NMLS licence is currently inactive.",
         "educationInstitutions": [
           "Rocky Ridge School of Business"
         ]
@@ -1084,7 +1069,7 @@
     },
     {
       "fileName": "09-samuel-adeyemi.txt",
-      "name": "09-samuel-adeyemi.txt",
+      "name": "Samuel Adeyemi",
       "contact": {
         "emails": [
           "samuel.adeyemi@example.com"
@@ -1099,15 +1084,15 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Samuel Adeyemi",
         "headline": "Mortgage Loan Officer",
-        "totalYearsExperience": 6,
+        "totalYearsExperience": 8,
         "criteria": [
           {
             "criterionId": "c1",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Holds an active NMLS mortgage loan originator licence.",
+            "reason": "The resume states an active NMLS licence number and ongoing renewal.",
             "quotes": [
               "NMLS #1520984 — licence renewed and active, 2024"
             ],
@@ -1118,10 +1103,9 @@
             "criterionId": "c2",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Has six years of experience originating residential purchase and refinance loans with high volumes.",
+            "reason": "The candidate has over six years of experience originating residential loans with significant volume.",
             "quotes": [
-              "Mortgage loan officer with six years of origination experience.",
-              "Originated over $110M across 380 loans, mostly purchase business."
+              "Mortgage loan officer with six years of origination experience."
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -1130,7 +1114,7 @@
             "criterionId": "c3",
             "rating": 4,
             "evidenceStatus": "shown",
-            "reason": "Demonstrates hands-on work with conventional, FHA, and VA loans with specific closing metrics.",
+            "reason": "Hands-on work with conventional, FHA, and VA purchase loans is detailed with percentages.",
             "quotes": [
               "Originate conventional, FHA and VA purchase loans; 40% of 2025 closings were first-time buyers using FHA."
             ],
@@ -1141,9 +1125,9 @@
             "criterionId": "c4",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Reconnected with realtor partners and added new agent relationships that produced business.",
+            "reason": "Shows realtor relationship building and open-house support that produced new business.",
             "quotes": [
-              "Reconnected with past realtor partners and added 9 new agent relationships through Saturday open-house support."
+              "Reconnected with past realtor partners and added 9 new agent relationships"
             ],
             "unverified": false,
             "droppedQuotes": 0
@@ -1152,7 +1136,7 @@
             "criterionId": "c5",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Maintains file compliance with low post-closing defect rates.",
+            "reason": "Maintains compliance knowledge and demonstrated a low QC defect rate.",
             "quotes": [
               "Averaged a 1% QC defect rate on post-closing reviews."
             ],
@@ -1163,7 +1147,7 @@
             "criterionId": "c6",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Works fully remote with borrowers using phone and video tools.",
+            "reason": "Works fully remotely with borrowers via phone and Microsoft Teams.",
             "quotes": [
               "Work fully remote with borrowers via phone and Microsoft Teams."
             ],
@@ -1174,7 +1158,7 @@
             "criterionId": "c7",
             "rating": 3,
             "evidenceStatus": "shown",
-            "reason": "Uses specific loan origination and CRM systems in day-to-day work.",
+            "reason": "Explicitly mentions daily use of Encompass and a CRM.",
             "quotes": [
               "Used Encompass and Velocify CRM daily."
             ],
@@ -1183,18 +1167,18 @@
           }
         ],
         "topStrengths": [
-          "Extensive experience in residential mortgage origination and large volume closed",
-          "Active NMLS licence with up-to-date continuing education and compliance knowledge",
-          "Proven track record in remote selling and building realtor referral pipelines"
+          "Solid track record of residential loan origination volume",
+          "Active NMLS licence with verified compliance history",
+          "Proven success in building and rebuilding referral partner relationships"
         ],
-        "biggestGap": "None significant for the core role requirements.",
+        "biggestGap": "No mention of USDA or jumbo loan experience beyond conventional, FHA, and VA.",
         "transferableStrength": null,
         "thingsToClarify": [
-          "Details regarding the planned career break from 2022 to 2024"
+          "Details regarding the planned career break between 2022 and 2024"
         ],
-        "oneLineReason": "The candidate has six years of residential mortgage origination experience, an active NMLS licence, and proven success with loan programs and remote sales.",
+        "oneLineReason": "The candidate has extensive residential loan origination experience, an active NMLS licence, and a documented history of successful remote production.",
         "educationInstitutions": [
-          "Georgia Lakes University"
+          "Georgia Lakes University (fictional)"
         ]
       },
       "flags": [],
@@ -1202,7 +1186,7 @@
     },
     {
       "fileName": "10-grace-liu.txt",
-      "name": "10-grace-liu.txt",
+      "name": "Grace Liu",
       "contact": {
         "emails": [
           "grace.liu@example.com"
@@ -1217,7 +1201,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Grace Liu",
         "headline": "Frontend Developer",
         "totalYearsExperience": 5,
         "criteria": [
@@ -1225,7 +1209,7 @@
             "criterionId": "c1",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No NMLS mortgage loan originator license is mentioned.",
+            "reason": "No mention of an NMLS license.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1234,7 +1218,7 @@
             "criterionId": "c2",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "The candidate has no experience originating residential purchase or refinance loans.",
+            "reason": "No experience originating residential mortgage loans.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1243,7 +1227,7 @@
             "criterionId": "c3",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no hands-on experience with loan programs listed.",
+            "reason": "No hands-on work with mortgage loan programs.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1252,7 +1236,7 @@
             "criterionId": "c4",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No referral pipeline building activities are described.",
+            "reason": "No referral pipeline building experience mentioned.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1261,7 +1245,7 @@
             "criterionId": "c5",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "Compliance and clean files are not mentioned in the resume.",
+            "reason": "No compliance or clean files experience provided.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1270,7 +1254,7 @@
             "criterionId": "c6",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "Remote selling and communication for mortgages are not mentioned.",
+            "reason": "No remote sales or mortgage communication experience shown.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1279,21 +1263,23 @@
             "criterionId": "c7",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No LOS or CRM tools are listed or described.",
+            "reason": "No usage of a loan origination system or mortgage CRM mentioned.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
           }
         ],
         "topStrengths": [
-          "Frontend engineering background"
+          "Frontend web development expertise",
+          "React and TypeScript proficiency",
+          "Performance optimization experience"
         ],
-        "biggestGap": "Complete lack of mortgage industry experience and lack of an NMLS license.",
+        "biggestGap": "Complete lack of mortgage industry experience, NMLS licensing, and loan origination background.",
         "transferableStrength": null,
         "thingsToClarify": [
-          "Verify interest in transitioning from software engineering to mortgage origination."
+          "Verify the nature of the mortgage broker landing page project."
         ],
-        "oneLineReason": "The candidate is a frontend developer with no mortgage origination experience or NMLS license.",
+        "oneLineReason": "The candidate has a software engineering background with no mortgage origination experience or NMLS license.",
         "educationInstitutions": [
           "Evergreen Coast University"
         ]
@@ -1303,7 +1289,7 @@
     },
     {
       "fileName": "11-ben-carter.txt",
-      "name": "11-ben-carter.txt",
+      "name": "Ben Carter",
       "contact": {
         "emails": [
           "ben.carter@example.com"
@@ -1318,7 +1304,7 @@
       "status": "done",
       "error": null,
       "assessment": {
-        "candidateName": null,
+        "candidateName": "Ben Carter",
         "headline": "Restaurant General Manager",
         "totalYearsExperience": 9,
         "criteria": [
@@ -1326,7 +1312,7 @@
             "criterionId": "c1",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no mention of an NMLS license anywhere in the resume.",
+            "reason": "The resume contains no mention of an NMLS license or mortgage origination.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1335,7 +1321,7 @@
             "criterionId": "c2",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "The candidate's background is entirely in restaurant management rather than residential mortgage origination.",
+            "reason": "There is no experience in residential mortgage origination, only hospitality management.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1344,7 +1330,7 @@
             "criterionId": "c3",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No knowledge or handling of conventional, FHA, VA, USDA, or jumbo loans is reported.",
+            "reason": "No knowledge of loan programs such as conventional, FHA, or VA loans is mentioned.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1353,7 +1339,7 @@
             "criterionId": "c4",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "No experience in building a referral pipeline with realtors or builders is mentioned.",
+            "reason": "No experience building referral pipelines with realtors or builders is documented.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1362,7 +1348,7 @@
             "criterionId": "c5",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "Compliance with mortgage regulations such as TRID or RESPA is not referenced.",
+            "reason": "Compliance with mortgage regulations like TRID or RESPA is not mentioned.",
             "quotes": [],
             "unverified": false,
             "droppedQuotes": 0
@@ -1371,111 +1357,8 @@
             "criterionId": "c6",
             "rating": 0,
             "evidenceStatus": "not_mentioned",
-            "reason": "There is no evidence of remote selling or advising clients over phone or video in a financial context.",
+            "reason": "There is no evidence of remote selling or advising clients by phone or video.",
             "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c7",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "No experience using loan origination systems or financial CRMs is documented.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          }
-        ],
-        "topStrengths": [
-          "Strong P&L management and revenue oversight in a high-volume environment",
-          "Extensive leadership and staff management experience",
-          "Proven ability to control costs and improve operational efficiency"
-        ],
-        "biggestGap": "Complete lack of mortgage industry experience, licenses, and technical product knowledge.",
-        "transferableStrength": "Experience managing P&L, customer service, and daily operations can translate to client relationship management and business organization.",
-        "thingsToClarify": [
-          "Verify interest and feasibility of transitioning from hospitality to mortgage origination and obtaining necessary licensing."
-        ],
-        "oneLineReason": "The candidate brings strong general management experience from the hospitality industry but lacks any mortgage origination background or licensing.",
-        "educationInstitutions": []
-      },
-      "flags": [],
-      "outreach": null
-    },
-    {
-      "fileName": "12-olivia-grant.txt",
-      "name": "12-olivia-grant.txt",
-      "contact": {
-        "emails": [
-          "olivia.grant@example.com"
-        ],
-        "phones": [
-          "(555) 862-1470"
-        ],
-        "links": []
-      },
-      "resumeText": "OLIVIA GRANT, RDH\n[email removed] | [phone removed] | Portland, OR\n\nRegistered dental hygienist with 7 years of clinical experience.\n\nEXPERIENCE\nDental Hygienist, Bright Smile Family Dentistry (fictional) — 2019 to present\n- Provide cleanings, periodontal assessments and patient education for 10 to 12 patients a day.\n- Explain treatment plans and insurance coverage to patients before procedures.\n- Trained two new hygienists on charting software.\n\nDental Hygienist, Willamette Dental Group (fictional) — 2017 to 2019\n- Performed prophylaxis and X-rays; maintained infection control standards.\n\nLICENCES\nOregon Dental Hygiene License (active)\n\nEDUCATION\nA.A.S. Dental Hygiene, Cascade Valley Community College (fictional)\n",
-      "textHash": "b8deac4cd3629447d186c4694f72e1c3fe472e11c03f8e1fde775ebfc1e25a10",
-      "status": "done",
-      "error": null,
-      "assessment": {
-        "candidateName": null,
-        "headline": "Dental Hygienist",
-        "totalYearsExperience": 7,
-        "criteria": [
-          {
-            "criterionId": "c1",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "The resume lists only a dental hygiene license and contains no mention of an NMLS mortgage loan originator license.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c2",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "No experience originating residential purchase or refinance loans is mentioned.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c3",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "There is no record of working with conventional, FHA, VA, USDA, or jumbo loan programs.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c4",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "No referral pipeline building with realtors, builders, or planners is described.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c5",
-            "rating": 0,
-            "evidenceStatus": "not_mentioned",
-            "reason": "Compliance with TRID, RESPA, or fair lending is not mentioned.",
-            "quotes": [],
-            "unverified": false,
-            "droppedQuotes": 0
-          },
-          {
-            "criterionId": "c6",
-            "rating": 1,
-            "evidenceStatus": "shown",
-            "reason": "The candidate has client communication experience in a clinical setting, but no remote mortgage sales results.",
-            "quotes": [
-              "Provide cleanings, periodontal assessments and patient education for 10 to 12 patients a day."
-            ],
             "unverified": false,
             "droppedQuotes": 0
           },
@@ -1490,16 +1373,120 @@
           }
         ],
         "topStrengths": [
-          "Client communication and education",
-          "Consistent clinical work history",
-          "Explaining complex plans and coverage"
+          "Strong general management experience with P&L accountability",
+          "Proven track record of cost reduction",
+          "Team leadership and staff management"
         ],
-        "biggestGap": "Lacks an active NMLS license and any mortgage origination experience.",
-        "transferableStrength": "Client advisory experience and explaining coverage terms to customers.",
+        "biggestGap": "Complete lack of mortgage industry experience, license, and product knowledge.",
+        "transferableStrength": "Experience managing operations, P&L, and customer service in hospitality.",
         "thingsToClarify": [
-          "Interest and timeline for obtaining an NMLS license"
+          "Whether the candidate has any background or education in finance or mortgages"
         ],
-        "oneLineReason": "The candidate has a background in dental hygiene with no relevant mortgage origination experience or NMLS licensure.",
+        "oneLineReason": "The candidate has a solid background in restaurant management but lacks any mortgage industry experience or licensing.",
+        "educationInstitutions": []
+      },
+      "flags": [],
+      "outreach": null
+    },
+    {
+      "fileName": "12-olivia-grant.txt",
+      "name": "Olivia Grant",
+      "contact": {
+        "emails": [
+          "olivia.grant@example.com"
+        ],
+        "phones": [
+          "(555) 862-1470"
+        ],
+        "links": []
+      },
+      "resumeText": "OLIVIA GRANT, RDH\n[email removed] | [phone removed] | Portland, OR\n\nRegistered dental hygienist with 7 years of clinical experience.\n\nEXPERIENCE\nDental Hygienist, Bright Smile Family Dentistry (fictional) — 2019 to present\n- Provide cleanings, periodontal assessments and patient education for 10 to 12 patients a day.\n- Explain treatment plans and insurance coverage to patients before procedures.\n- Trained two new hygienists on charting software.\n\nDental Hygienist, Willamette Dental Group (fictional) — 2017 to 2019\n- Performed prophylaxis and X-rays; maintained infection control standards.\n\nLICENCES\nOregon Dental Hygiene License (active)\n\nEDUCATION\nA.A.S. Dental Hygiene, Cascade Valley Community College (fictional)\n",
+      "textHash": "b8deac4cd3629447d186c4694f72e1c3fe472e11c03f8e1fde775ebfc1e25a10",
+      "status": "done",
+      "error": null,
+      "assessment": {
+        "candidateName": "Olivia Grant",
+        "headline": "Dental Hygienist",
+        "totalYearsExperience": 7,
+        "criteria": [
+          {
+            "criterionId": "c1",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "No NMLS licence or mention of mortgage licensing is present in the resume.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c2",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "The candidate's work history is entirely in dental hygiene rather than residential mortgage origination.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c3",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "There is no mention of mortgage loan programs like conventional, FHA, VA, USDA, or jumbo loans.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c4",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "No referral pipeline building or business development with realtors or builders is mentioned.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c5",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "No experience with mortgage compliance regulations such as TRID or RESPA is provided.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c6",
+            "rating": 1,
+            "evidenceStatus": "shown",
+            "reason": "The candidate has direct patient communication experience, but not in remote mortgage sales.",
+            "quotes": [
+              "Provide cleanings, periodontal assessments and patient education for 10 to 12 patients a day."
+            ],
+            "unverified": false,
+            "droppedQuotes": 0
+          },
+          {
+            "criterionId": "c7",
+            "rating": 0,
+            "evidenceStatus": "not_mentioned",
+            "reason": "No experience with loan origination systems or mortgage CRMs is mentioned.",
+            "quotes": [],
+            "unverified": false,
+            "droppedQuotes": 0
+          }
+        ],
+        "topStrengths": [
+          "Strong patient communication and education skills",
+          "Consistent clinical experience over seven years",
+          "Experience explaining treatment plans and coverage"
+        ],
+        "biggestGap": "Complete lack of mortgage industry experience, licensing, and loan origination background.",
+        "transferableStrength": "Explaining treatment plans and coverage details to clients may translate well to advising borrowers on loan terms.",
+        "thingsToClarify": [
+          "Does the candidate have any transferable background in finance or sales?",
+          "Is the candidate willing to obtain an NMLS licence and undergo complete retraining?"
+        ],
+        "oneLineReason": "The candidate has a background in dental hygiene with no mortgage industry experience or licensing.",
         "educationInstitutions": [
           "Cascade Valley Community College"
         ]
