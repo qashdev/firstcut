@@ -104,8 +104,8 @@ ${input.assessmentSummary}
 Return:
 - questions: 4 or 5 interview questions aimed at this person's specific gaps, low-rated criteria, unverified claims and things to clarify. Each has "targets" (what it checks) and "goodAnswer" (what a strong answer sounds like). No generic questions.
 - inviteEmail: a short, warm email inviting ${input.candidateName} to an interview for the role. Use placeholders [Your name], [Company name] and [Proposed times]. Do not promise anything.
-- declineEmail: a short, kind decline email. Do not give reasons that could be discriminatory or reveal scoring.
-- Both emails greet the person by first name and use blank lines between the greeting, paragraphs and sign-off.
+- declineEmail: a short, kind decline email. Thank them for applying, and do not say or imply that we have spoken. Do not give reasons that could be discriminatory or reveal scoring.
+- Start both emails with "Hi ${input.candidateName.split(" ")[0]}," and use blank lines between the greeting, paragraphs and sign-off.
 - ${FAIRNESS_RULE}
 - ${DATA_RULE}`;
 }
