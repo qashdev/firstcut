@@ -1,0 +1,30 @@
+# Runs the 12 fictional sample resumes through the real AI and saves the
+# results used by "Try with sample data", plus the eval report.
+# Needs a repository secret called GEMINI_API_KEY.
+name: Build sample results
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run sample:build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+      - run: npm test
+      - name: Save the results
+        run: |
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git add data/sample/results.json data/sample/eval-report.md
+          git commit -m "Save sample results and eval report from a real Gemini run"
+          git push
