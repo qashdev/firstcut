@@ -11,7 +11,8 @@ import {
 } from "./ai/schemas";
 import { askPrompt, assessmentPrompt, criteriaPrompt, jobPostPrompt, outreachPrompt } from "./ai/prompts";
 import { redact } from "./resume/redact";
-import { AI_TEXT_WARNING, findInjection } from "./resume/safety";
+import { findName, tidyName } from "./resume/name";
+import { AI_TEXT_WARNING, findInjection, removeInjection } from "./resume/safety";
 import { normalize } from "./scoring/normalize";
 import { quoteExists, verifyAll } from "./scoring/verify";
 import { checkJd } from "./jd-check";
@@ -45,7 +46,11 @@ export async function assessResume(
   role: Pick<Role, "title" | "criteria">,
   resumeText: string,
 ): Promise<{ assessment: Assessment; cached: boolean }> {
-  const { data, cached } = await callJson(assessmentPrompt(role.title, role.criteria, resumeText), AssessmentSchema);
+  // Text aimed at AI tools is cut out before the AI reads the resume.
+  const { data, cached } = await callJson(
+    assessmentPrompt(role.title, role.criteria, removeInjection(resumeText)),
+    AssessmentSchema,
+  );
 
   const criteria = verifyAll(
     resumeText,
@@ -56,7 +61,7 @@ export async function assessResume(
   return {
     cached,
     assessment: {
-      candidateName: data.candidateName?.trim() || null,
+      candidateName: data.candidateName?.trim() ? tidyName(data.candidateName) : findName(resumeText),
       headline: data.headline,
       totalYearsExperience: data.totalYearsExperience,
       criteria,
@@ -167,7 +172,7 @@ export async function askCandidates(
     askPrompt(
       question,
       role.title,
-      refs.map((r) => ({ ref: r.ref, text: r.candidate.resumeText })),
+      refs.map((r) => ({ ref: r.ref, text: removeInjection(r.candidate.resumeText) })),
     ),
     AskSchema,
     { temperature: 0.1, useCache: false },

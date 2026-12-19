@@ -2,7 +2,7 @@
 
 **FirstCut turns a pile of resumes into a shortlist a recruiter can trust, because every pick shows its proof.**
 
-Live demo: **[ADD YOUR VERCEL LINK]** · Click **Try with sample data** to see the full product in a few seconds.
+Live demo: **https://firstcut-eta.vercel.app** · Click **Try with sample data** to see the full product in a few seconds.
 
 ![FirstCut shortlist](docs/screenshot.png) <!-- ADD: save a screenshot of the shortlist as docs/screenshot.png -->
 
@@ -28,7 +28,7 @@ Recruiters don't lack scores. They lack scores they can check and defend to a hi
 - **Evidence matrix.** Candidates × criteria grid, coloured by evidence strength, with unverified claims marked. Click a cell to jump to the quote.
 - **Hiring-manager share link.** A read-only page with the shortlist and proof (optionally blind). The hiring manager marks each person Interview / Not now with a note, and it appears on the recruiter's screen.
 - **Ask about these candidates.** Questions like "Who has worked with self-employed borrowers?" are answered only from the resumes, and every quoted line is checked in code.
-- **Fairness and safety.** Blind mode hides names, contact details and school names. Contact details are removed before the AI sees a resume. Resumes containing text aimed at AI tools (or text in a tiny hidden font) are flagged, never rejected, and the AI is told to treat resume text as data.
+- **Fairness and safety.** Blind mode hides names, contact details and school names. Contact details are removed before the AI sees a resume. Resumes containing text aimed at AI tools (or text in a tiny hidden font) are flagged, never rejected, that text is removed before the AI reads the resume, and the AI is told to treat resume text as data.
 
 ## How the scoring works
 
@@ -82,7 +82,7 @@ npm run dev
 
 <!-- ADD: paste the table from data/sample/eval-report.md after running `npm run sample:build` or `npm run eval`. Do not edit the numbers. -->
 
-The eval checks that the three clearly strong candidates come out on top, the keyword-stuffed resume doesn't, the resume with hidden instructions is flagged and gains nothing compared with the same resume without the instruction, career changers reach "Worth a second look", and clear mismatches don't.
+The eval checks that the three clearly strong candidates come out on top, the keyword-stuffed resume doesn't, the resume with hidden instructions is flagged and gains nothing compared with the same resume without the instruction, a career changer and a candidate with a career gap reach "Worth a second look" or better, and clear mismatches don't.
 
 ## Privacy choices
 

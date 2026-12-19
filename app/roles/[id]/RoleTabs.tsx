@@ -10,7 +10,7 @@ export function RoleTabs({ roleId, confirmed }: { roleId: string; confirmed: boo
     { href: `/roles/${roleId}/job-post`, label: "Job post", enabled: true },
   ];
   return (
-    <nav aria-label="Role sections" className="mt-4 flex gap-1 overflow-x-auto">
+    <nav aria-label="Role sections" className="mt-4 flex gap-1 overflow-x-auto overflow-y-hidden">
       {tabs.map((tab) => {
         const active = pathname === tab.href;
         const className = `-mb-px border-b-2 px-3 py-2 text-sm font-medium ${
