@@ -174,7 +174,7 @@ export function Uploader({ roleId, disabledReason, startOpen, failedCandidates, 
                       {doneCount} of {items.length} done
                     </p>
                     <button type="button" className="btn btn-primary" disabled={running || waitingCount === 0} onClick={() => runQueue(items.filter((i) => i.status === "waiting"))}>
-                      {running ? "Analysing…" : `Analyse ${waitingCount} resume${waitingCount === 1 ? "" : "s"}`}
+                      {running ? "Analysing…" : waitingCount === 0 ? "All files processed" : `Analyse ${waitingCount} resume${waitingCount === 1 ? "" : "s"}`}
                     </button>
                   </div>
                   <ul className="mt-2 divide-y divide-line rounded-md border border-line">

@@ -85,7 +85,10 @@ export async function proposeCriteria(jdText: string): Promise<{
   // Code-based warnings first (always reliable), then any extra ones from the AI.
   const warnings = checkJd(jdText);
   for (const w of data.warnings) {
-    if (!warnings.some((existing) => existing.phrase.toLowerCase() === w.phrase.toLowerCase())) warnings.push(w);
+    // Skip it if we already warn about the same words, for example "young" and "young, energetic team".
+    const phrase = w.phrase.toLowerCase();
+    const known = warnings.some((e) => phrase.includes(e.phrase.toLowerCase()) || e.phrase.toLowerCase().includes(phrase));
+    if (!known) warnings.push(w);
   }
 
   return {

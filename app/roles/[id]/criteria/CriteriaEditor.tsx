@@ -84,7 +84,7 @@ export function CriteriaEditor({ roleId, initialCriteria, confirmed, warnings, l
 
       {locked && <p className="mt-6 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted">{lockedReason}</p>}
 
-      <div className="mt-6 overflow-x-auto rounded-md border border-line bg-surface">
+      <div className="relative mt-6 overflow-x-auto rounded-md border border-line bg-surface">
         <table className="w-full min-w-[640px] text-sm">
           <thead>
             <tr className="border-b border-line text-left">
